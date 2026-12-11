@@ -70,8 +70,8 @@ const projetos = [
     imagem: dl,
     resumo: "Análise de indicadores posturais e motores por Deep Learning em vídeos: estudo exploratório",
     descricao:
-      " Tema e projeto desenvolvido por mim, com objetivo e compreender a sobrecarga corporal em pessoas neurodivergentes",
-    resultado: "Pipeline do meu projeto utilizando redes neurais e MediaPipe",
+      " Tema e pipeline desenvolvido por mim, com objetivo e compreender a sobrecarga corporal em pessoas neurodivergentes",
+    resultado: "Efeitos da sobrecarga corporal compreendidos; próximo passo: integrar mais indicadores ao código para refinar os resultados.",
     link: "https://colab.research.google.com/drive/1b2793DeNxA16ZGXaTHHvLX6H7fY_Htyd?usp=sharing",
     linkTexto: "Abrir no Colab",
   },
