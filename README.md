@@ -1,1 +1,1 @@
-Repositório criado para o meu portifólio
+Repositório criado para o meu portfólio
