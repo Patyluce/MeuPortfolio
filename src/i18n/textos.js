@@ -1,5 +1,5 @@
 // Todos os textos do site, em português e inglês.
-// Para mudar uma frase, edite aqui (as duas versões).
+// Para mudar uma frase, editar aqui (as duas versões).
 
 export const textos = {
   pt: {
@@ -18,11 +18,11 @@ export const textos = {
     },
     hero: {
       ola: "Olá, eu sou a Patrícia 👋",
-      titulo: "Desenvolvedora backend e apaixonada por dados",
+      titulo: "Desenvolvedora de software e analista de dados",
       sub: [
-        "Hoje atuo com ",
+        "Comecei em Letras, me encontrei na tecnologia e hoje trabalho com ",
         "COBOL Mainframe",
-        " na Spread Tecnologia, sou formada em Sistemas para Internet e estudo Deep Learning na pós do CIn UFPE.",
+        " Sigo estudando Deep Learning e buscando conhecimento.",
       ],
       verProjetos: "Ver projetos",
       falar: "Falar comigo",
@@ -158,11 +158,11 @@ export const textos = {
     },
     hero: {
       ola: "Hi, I'm Patrícia 👋",
-      titulo: "Backend developer and data enthusiast",
+      titulo: "Software Developer and Data Analyst",
       sub: [
-        "I currently work with ",
+        "I started in Languages and Literature, found myself in tech, and today I work with ",
         "COBOL Mainframe",
-        " at Spread Tecnologia, I have a degree in Web Systems (Sistemas para Internet) and I'm studying Deep Learning in a postgraduate program at CIn UFPE.",
+        ". I continue studying Deep Learning and seeking knowledge.",
       ],
       verProjetos: "See projects",
       falar: "Get in touch",
