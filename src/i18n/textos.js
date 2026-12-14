@@ -9,6 +9,10 @@ export const textos = {
     menuFechar: "Fechar menu",
     menuPrincipal: "Principal",
     trocarIdioma: "Mudar idioma para inglês",
+    logo: {
+      parte1: "Meu",
+      parte2: "Portfólio",
+    },
     menu: {
       projetos: "Projetos",
       jornada: "Minha jornada",
@@ -149,6 +153,10 @@ export const textos = {
     menuFechar: "Close menu",
     menuPrincipal: "Main",
     trocarIdioma: "Mudar idioma para português",
+     logo: {
+      parte1: "My",
+      parte2: "Portfolio",
+    },
     menu: {
       projetos: "Projects",
       jornada: "My journey",

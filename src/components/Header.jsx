@@ -35,7 +35,10 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         <a href="#inicio" className="logo" onClick={() => setAberto(false)}>
-          Patrícia <span>Lucena</span>
+                 <a href="#inicio" className="logo" onClick={() => setAberto(false)}>
+          {t.logo.parte1} <span>{t.logo.parte2}</span>
+        </a>
+
         </a>
 
         <div className="header-direita">
