@@ -1,4 +1,5 @@
 import { ArrowDown, Mail } from "lucide-react";
+import { useIdioma } from "../i18n/idioma";
 import eu from "../assets/eu.png";
 import astronauta from "../assets/astronauta.png";
 import java from "../assets/java.png";
@@ -18,27 +19,28 @@ const techs = [
 ];
 
 export default function Hero() {
+  const { t } = useIdioma();
+  const h = t.hero;
   return (
     <section id="inicio" className="hero">
       <div className="container hero-inner">
         <div className="hero-texto">
-          <p className="eyebrow">Olá, eu sou a Patrícia 👋</p>
-          <h1>Desenvolvedora de software e analista de dados</h1>
+          <p className="eyebrow">{h.ola}</p>
+          <h1>{h.titulo}</h1>
           <p className="hero-sub">
-            Comecei em Letras, me encontrei na tecnologia e hoje trabalho com  <strong>COBOL Mainframe</strong> . Sigo estudando 
-            <strong> Deep Learning </strong> e buscando conhecimento.
+            {h.sub[0]}<strong>{h.sub[1]}</strong>{h.sub[2]}
           </p>
 
           <div className="hero-acoes">
             <a href="#projetos" className="btn btn-claro">
-              Ver projetos <ArrowDown size={18} />
+              {h.verProjetos} <ArrowDown size={18} />
             </a>
             <a href="#contatos" className="btn btn-contorno">
-              <Mail size={18} /> Falar comigo
+              <Mail size={18} /> {h.falar}
             </a>
           </div>
 
-          <ul className="techs" aria-label="Tecnologias">
+          <ul className="techs" aria-label={h.techs}>
             {techs.map((t) => (
               <li key={t.nome} title={t.nome}>
                 <img src={t.img} alt={t.nome} />
@@ -48,7 +50,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-foto">
-          <img src={eu} alt="Patrícia Lucena sorrindo em frente ao computador" />
+          <img src={eu} alt={h.altFoto} />
         </div>
       </div>
       <img src={astronauta} alt="" aria-hidden="true" className="hero-astro" />

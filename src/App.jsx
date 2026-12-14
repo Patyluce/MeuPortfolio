@@ -8,11 +8,12 @@ import Livros from "./components/Livros";
 import Cargo from "./components/Cargo";
 import Contatos from "./components/Contatos";
 import Footer from "./components/Footer";
+import { useIdioma } from "./i18n/idioma";
 
 function Portfolio() {
   const { hash } = useLocation();
+  const { t } = useIdioma();
 
-  // rola até a seção quando a URL tem #secao
   useEffect(() => {
     if (!hash) return;
     const el = document.getElementById(hash.slice(1));
@@ -21,7 +22,7 @@ function Portfolio() {
 
   return (
     <>
-      <a href="#conteudo" className="skip-link">Pular para o conteúdo</a>
+      <a href="#conteudo" className="skip-link">{t.pularConteudo}</a>
       <Header />
       <main id="conteudo">
         <Hero />
@@ -36,6 +37,7 @@ function Portfolio() {
   );
 }
 
+// As URLs antigas (/projetos, /jornada...) continuam funcionando.
 const antigas = {
   "/projetos": "projetos",
   "/jornada": "jornada",
