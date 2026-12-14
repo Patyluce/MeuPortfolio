@@ -9,7 +9,6 @@ export default function Header() {
   const [aberto, setAberto] = useState(false);
   const [ativa, setAtiva] = useState("");
 
-  // destaca no menu a seção que está na tela
   useEffect(() => {
     const obs = new IntersectionObserver(
       (entradas) => {

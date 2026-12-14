@@ -46,10 +46,10 @@ export default function Projetos() {
       document.body.style.overflow = "";
       window.removeEventListener("keydown", tecla);
     };
-    
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [aberto]);
 
-
+  // se trocar o idioma com a janela aberta, mostra o mesmo projeto no novo idioma
   const atual = aberto ? projetos.find((x) => x.imagem === aberto.imagem) : null;
 
   return (

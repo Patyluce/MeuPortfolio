@@ -8,9 +8,9 @@ function idiomaInicial() {
     const salvo = localStorage.getItem("idioma");
     if (salvo === "pt" || salvo === "en") return salvo;
   } catch {
-
+    
   }
-
+  
   return navigator.language?.toLowerCase().startsWith("en") ? "en" : "pt";
 }
 
